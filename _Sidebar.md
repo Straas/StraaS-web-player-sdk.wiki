@@ -2,7 +2,7 @@
 - [Import Strass SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki#import-straas-sdk)
 - [How to use Strass SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki#how-to-use-straas-sdk)
 - [Initialize player](https://github.com/StraaS/StraaS-web-player-sdk/wiki#initialize-player)
-- [Player APIs](https://github.com/StraaS/StraaS-web-player-sdk/wiki#player-apis)
+- [Player APIs](https://github.com/StraaS/StraaS-web-player-sdk/wiki#player-properties)
 - [Player Events](https://github.com/StraaS/StraaS-web-player-sdk/wiki#player-events)
 - [Player Functions](https://github.com/StraaS/StraaS-web-player-sdk/wiki#player-functions)
 - [Get iframe from player](https://github.com/StraaS/StraaS-web-player-sdk/wiki#get-iframe-from-player)
