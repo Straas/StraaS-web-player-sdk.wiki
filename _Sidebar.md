@@ -1,5 +1,5 @@
 [SDK Player](https://github.com/StraaS/StraaS-web-player-sdk/wiki)
-- [Import Strass SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki#import-strass-sdk)
+- [Import Strass SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki#import-straas-sdk)
 - [How to use Strass SDK](https://github.com/StraaS/StraaS-web-player-sdk/wiki#how-to-use-strass-sdk)
 - [Initialize player](https://github.com/StraaS/StraaS-web-player-sdk/wiki#initialize-player)
 - [Player APIs](https://github.com/StraaS/StraaS-web-player-sdk/wiki#player-apis)
