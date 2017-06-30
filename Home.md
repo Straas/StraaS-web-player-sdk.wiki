@@ -358,6 +358,7 @@ player.volume = 0.5 // set player volume to 0.5
   Get or set the current time (in seconds)
 
 * **currentLiveDateTime**
+
   Notice: This property is available on 1.3.0(beta)
 
   Get recorded date & time on playback video if it is available, otherwise null is returned.
