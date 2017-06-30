@@ -365,9 +365,9 @@ player.volume = 0.5 // set player volume to 0.5
 
   The value of the property is measured in milliseconds which is the same as 
 
-```javascript
-(new Date()).getTime()
-``` 
+  ```javascript
+  (new Date()).getTime()
+  ``` 
 
   For more information and usage, feel free to read:
 
