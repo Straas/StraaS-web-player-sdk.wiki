@@ -357,6 +357,16 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get or set the current time (in seconds)
 
+* **currentLiveDateTime**
+
+  Get recorded date & time on playback video if it is available, otherwise null is returned.
+
+  The value of the property is measured in milliseconds which is the same as 
+
+```javascript
+(new Date()).getTime()
+``` 
+
 * **duration** `readonly`
 
   Get the length in time of the video in seconds.
