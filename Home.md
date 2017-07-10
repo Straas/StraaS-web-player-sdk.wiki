@@ -65,6 +65,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
   <head> <meta charset="utf-8"> </head>
   <body>
     <div id="player"></div>
+    <!-- https://github.com/StraaS/StraaS-web-player-sdk/releases //-->
     <script src="https://app.straas.net/sdk/1.3.0/player-sdk.js"></script>
     <script src="./index.js"></script>
   </body>
@@ -74,6 +75,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 ## Import StraaS SDK
 
 ```js
+<!-- https://github.com/StraaS/StraaS-web-player-sdk/releases //-->
 <script src="https://app.straas.net/sdk/1.3.0/player-sdk.js"></script>
 ```
 
