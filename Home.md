@@ -45,7 +45,7 @@
 
 # Breaking Change
 
-#### consider stability and compatibility, start from v1.3.0, the lastest link ( https://app.straas.net/straas_sdk ) NO LONGER redirect to latest version, and will be deprecated in the feature. We encourage our users to migrate to fixed URL instead of straas_sdk, and test in development or staging environment for new release.
+#### consider stability and compatibility, start from v1.3.0, the lastest link ( https://app.straas.net/straas_sdk ) NO LONGER redirects to latest version, and will be deprecated in the feature. We encourage our users to migrate to fixed URL instead of straas_sdk, and fully test in development or staging environment for new release.
 
 # Getting Started
 
