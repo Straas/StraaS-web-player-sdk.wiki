@@ -37,6 +37,7 @@
       - [**liveended**](#liveended)
       - [**livepreparing**](#livepreparing)
       - [**livestreaming**](#livestreaming)
+      - [**levelchange**](#levelchange-supported-since-v150)
   - [Player Functions](#player-functions)
   - [Get iframe from player](#get-iframe-from-player)
   - [Sample Code (index.js)](#sample-code-indexjs)
@@ -587,7 +588,6 @@ player = new Player(..., {
  * Sent when a seek operation begins.
 #### **stalled**
  * Sent when the user agent is trying to fetch media data, but data is unexpectedly not forthcoming.
-
 #### **suspend** 
  * Sent when loading of the media is suspended; this may happen either because the download has completed or because it has been paused for any other reason.
 #### **timeupdate**
@@ -609,6 +609,8 @@ player = new Player(..., {
   * Sent when live is waiting for data.
 #### **livestreaming**
   * Sent when live is streaming.
+#### **levelchange** *(supported since v1.5.0)*
+  * Sent when player playback's quality level changed.
 
 ## Player Functions
 Besides player events, player functions enable developers to control the player object in a synchronous way.
