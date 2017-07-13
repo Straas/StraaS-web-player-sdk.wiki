@@ -447,14 +447,6 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get player concurrent users count.
 
-* **levels** `readonly` *(supported since v1.5.0)*
-
-  Get player's playback quality levels.
-
-  ```js
-  var levels = player.levels // [{idx: 0, bitrate: 600000, name: "video-360p", width: 640, height: 360}, {...}]
-  ```
-
 * **level** *(supported since v1.5.0)*
 
   Get or set player's quality level.
@@ -493,6 +485,14 @@ player.volume = 0.5 // set player volume to 0.5
   player.level = 1 // switch to level 720p, and turn off auto level selection
 
   player.level = Player.Quality.AUTO // turn on auto level selection
+  ```
+
+* **levels** `readonly` *(supported since v1.5.0)*
+
+  Get player's playback available quality levels.
+
+  ```js
+  var levels = player.levels // [{idx: 0, bitrate: 600000, name: "video-360p", width: 640, height: 360}, {...}]
   ```
 
 ## Player Events
