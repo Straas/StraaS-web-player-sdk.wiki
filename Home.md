@@ -468,6 +468,19 @@ player.volume = 0.5 // set player volume to 0.5
   * width: video width
   * height: video height
 
+  See sample **Level** object below:
+
+  ```js
+  {
+    idx: 0,
+    auto: true,
+    bitrate: 600000,
+    name: "video-360p",
+    width: 640,
+    height: 360
+  }
+  ```
+
   Setter takes a **level index** or a constant: `Player.Quality.AUTO`. For example: `0 ~ 2` are valid level indexes if we have 3 levels available.
 
   ```js
