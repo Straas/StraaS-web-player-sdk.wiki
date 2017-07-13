@@ -446,6 +446,41 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get player concurrent users count.
 
+* **levels** `readonly` *(supported since v1.5.0)*
+
+  Get player's playback quality levels.
+
+  ```js
+  var levels = player.levels // [{idx: 0, bitrate: 600000, name: "video-360p", width: 640, height: 360}, {...}]
+  ```
+
+* **level** *(supported since v1.5.0)*
+
+  Get or set player's quality level.
+
+  Getter returns a **Level** object, it represents a given quality level and contains quality level related info as below:
+
+  * auto: is auto level selection enabled or not
+  * bitrate: level bitrate
+  * idx: level index
+  * name: level name, this is for reference only
+  * width: video width
+  * height: video height
+
+  Setter takes a **level index** or a constant: `Player.Quality.AUTO`. For example: `0 ~ 2` are valid level indexes if we have 3 levels available.
+
+  ```js
+  // suppose now we have 2 levels, level 360p with idx 0 and level 720p with idx 1.
+
+  // get player's level
+  var currentLevel = player.level // {auto: true, idx: 0, bitrate: 600000, name: "video-360p", width: 640, height: 360}
+
+  // set player's level
+  player.level = 1 // switch to level 720p, and turn off auto level selection
+
+  player.level = Player.Quality.AUTO // turn on auto level selection
+  ```
+
 ## Player Events
 **events** parameter is also included in **Argument2**, it handle video changed event or error event.
 
