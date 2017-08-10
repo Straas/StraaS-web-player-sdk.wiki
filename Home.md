@@ -165,7 +165,7 @@ player = new Player('#player', {
     objectFit: Player.ObjectFit.COVER,
     ...
   },
-  options: {
+  videoJsOptions: {
     inactivityTimeout: 6000,
   },
   events: {...},
@@ -204,8 +204,8 @@ player = new Player('#player', {
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
-* **options** (optional):
-  Use `options` to customize the StraaS Player with your own videojs
+* **videoJsOptions** (optional):
+  Use `videoJsOptions` to customize the StraaS Player with your own videojs
   options such as `inactivityTimeout: 6000`.
 
   for instance:
@@ -215,7 +215,7 @@ player = new Player('#player', {
     id: 'QHYo2rfH',
     accountId: 'straas.io',
     type: Player.Type.VIDEO,
-    options: {
+    videoJsOptions: {
       // take the control bar disappear after 6 seconds (defaults 2 seconds)
       inactivityTimeout: 6000,
     }
