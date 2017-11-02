@@ -54,7 +54,7 @@ This section introduces how to initialize a StraaS player by iframe SDK. StraaS 
 
 # DEMO
 
-[https://straas.github.io/straas-web-player-sdk/](https://straas.github.io/StraaS-web-player-sdk/)
+[https://straas.github.io/straas-web-player-sdk/demo/](https://straas.github.io/StraaS-web-player-sdk/demo/)
 
 # HTML Sample
 
