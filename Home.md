@@ -40,17 +40,17 @@
     - [**livestreaming**](#livestreaming)
     - [**levelchange**](#levelchange-supported-since-v150)
 - [Player Functions](#player-functions)
-- [Get iframe from player](#get-iframe-from-player)
+    - [Get iframe from player](#get-iframe-from-player)
 
 <!-- /TOC -->
 
 # Overview
 
-Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player properties, player events, and player function are also provided in detail.
+Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player properties, player events, and player functions are also provided in detail.
 
 # Breaking Change
 
-**Consider stability and compatibility, The lastest link ( https://app.straas.net/straas_sdk ) ALWAYS redirects to version 1.2.3, and is deprecated. We encourage our users to migrate to fixed URL instead of straas_sdk, and fully test in development or staging environment for new release.**
+**The lastest link ( https://app.straas.net/straas_sdk ) will ALWAYS redirect to version 1.2.3, and its usage is deprecated. It's encouraged to use fixed URL instead of straas_sdk.**
 
 # Demo
 
@@ -627,7 +627,9 @@ player = new Player(..., {
   * Sent when player playback's quality level changed.
 
 ## Player Functions
-Besides player events, player functions enable developers to control the player object in a synchronous way.
+
+Player functions enable developers to control the player instance in a synchronous way.
+
 ```js
 player.playVideo(): void
 player.pauseVideo(): void
@@ -636,9 +638,9 @@ player.unMute(): void
 player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
 ```
 
-## Get iframe from player
+### Get iframe from player
 
-You can get iframe object from player API getIframe().
+You can get iframe object from player function getIframe().
 
 ```js
 var iframe = player.getIframe()
