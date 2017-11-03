@@ -6,41 +6,41 @@
   - [Import StraaS SDK](#import-straas-sdk)
   - [How to use StraaS SDK](#how-to-use-straas-sdk)
   - [Initialize player](#initialize-player)
-  - [Player Properties](#player-properties)
-  - [Player Events](#player-events)
-      - [**onVideoChange**](#onvideochange)
-      - [**onError**](#onerror)
-      - [**abort**](#abort)
-      - [**canplay**](#canplay)
-      - [**canplaythrough**](#canplaythrough)
-      - [**durationchange**](#durationchange)
-      - [**emptied**](#emptied)
-      - [**encrypted**](#encrypted)
-      - [**ended**](#ended)
-      - [**loadeddata**](#loadeddata)
-      - [**loadedmetadata**](#loadedmetadata)
-      - [**loadstart**](#loadstart)
-      - [**pause**](#pause)
-      - [**play**](#play)
-      - [**playing**](#playing)
-      - [**progress**](#progress)
-      - [**ratechange**](#ratechange)
-      - [**seeked**](#seeked)
-      - [**seeking**](#seeking)
-      - [**stalled**](#stalled)
-      - [**timeupdate**](#timeupdate)
-      - [**volumechange**](#volumechange)
-      - [**waiting**](#waiting)
-      - [**viewscountchange**](#viewscountchange)
-      - [**userscountchange**](#userscountchange)
-      - [**livestopped**](#livestopped)
-      - [**liveended**](#liveended)
-      - [**livepreparing**](#livepreparing)
-      - [**livestreaming**](#livestreaming)
-      - [**levelchange**](#levelchange-supported-since-v150)
-  - [Player Functions](#player-functions)
-  - [Get iframe from player](#get-iframe-from-player)
-  - [Sample Code (index.js)](#sample-code-indexjs)
+- [Player Properties](#player-properties)
+- [Player Events](#player-events)
+    - [**onVideoChange**](#onvideochange)
+    - [**onError**](#onerror)
+    - [**abort**](#abort)
+    - [**canplay**](#canplay)
+    - [**canplaythrough**](#canplaythrough)
+    - [**durationchange**](#durationchange)
+    - [**emptied**](#emptied)
+    - [**encrypted**](#encrypted)
+    - [**ended**](#ended)
+    - [**loadeddata**](#loadeddata)
+    - [**loadedmetadata**](#loadedmetadata)
+    - [**loadstart**](#loadstart)
+    - [**pause**](#pause)
+    - [**play**](#play)
+    - [**playing**](#playing)
+    - [**progress**](#progress)
+    - [**ratechange**](#ratechange)
+    - [**seeked**](#seeked)
+    - [**seeking**](#seeking)
+    - [**stalled**](#stalled)
+    - [**timeupdate**](#timeupdate)
+    - [**volumechange**](#volumechange)
+    - [**waiting**](#waiting)
+    - [**viewscountchange**](#viewscountchange)
+    - [**userscountchange**](#userscountchange)
+    - [**livestopped**](#livestopped)
+    - [**liveended**](#liveended)
+    - [**livepreparing**](#livepreparing)
+    - [**livestreaming**](#livestreaming)
+    - [**levelchange**](#levelchange-supported-since-v150)
+- [Player Functions](#player-functions)
+- [Get iframe from player](#get-iframe-from-player)
+- [Sample Code (index.js)](#sample-code-indexjs)
 
 <!-- /TOC -->
 
@@ -54,7 +54,9 @@ This section introduces how to initialize a StraaS player by iframe SDK. StraaS 
 
 # DEMO
 
-[https://straas.github.io/straas-web-player-sdk/demo/](https://straas.github.io/StraaS-web-player-sdk/demo/)
+Please refer to [online demo/basic](https://github.com/StraaS/StraaS-web-player-sdk/tree/gh-pages/demo/basic) for the basic example.
+
+Please refer to [https://straas.github.io/straas-web-player-sdk/demo/](https://straas.github.io/StraaS-web-player-sdk/demo/) for all the sample codes.
 
 # HTML Sample
 
@@ -613,7 +615,6 @@ player = new Player(..., {
  * Sent when player views count changed.
 #### **userscountchange**
  * Sent when concurrent users count changed.
-
 #### **livestopped**
   * Sent when streaming is stopped.
 #### **liveended**
@@ -635,8 +636,6 @@ player.unMute(): void
 player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
 ```
 
-
-
 ## Get iframe from player
 
 You can get iframe object from player API getIframe().
@@ -644,10 +643,3 @@ You can get iframe object from player API getIframe().
 ```js
 var iframe = player.getIframe()
 ```
-
-
-## Sample Code (index.js)
-
-Simplest Code, please see [online demo/basic](https://github.com/StraaS/StraaS-web-player-sdk/tree/gh-pages/basic)
-
-for more, please see [online demo](https://straas.github.io/StraaS-web-player-sdk/), also see [online demo source code](https://github.com/StraaS/StraaS-web-player-sdk)
