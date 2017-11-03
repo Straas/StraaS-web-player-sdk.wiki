@@ -1,7 +1,7 @@
 <!-- TOC -->
 
 - [Getting Started](#getting-started)
-- [DEMO](#demo)
+- [Demo](#demo)
 - [HTML Sample](#html-sample)
   - [Import StraaS SDK](#import-straas-sdk)
   - [How to use StraaS SDK](#how-to-use-straas-sdk)
@@ -52,7 +52,7 @@
 
 This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen.
 
-# DEMO
+# Demo
 
 Please refer to [online demo/basic](https://github.com/StraaS/StraaS-web-player-sdk/tree/gh-pages/demo/basic) for the basic example.
 
@@ -282,7 +282,7 @@ player = new Player('#player', {
 	  })
 	```
 
-  also see demo usage [https://straas.github.io/straas-sdk-example/plugin-usage/](https://straas.github.io/StraaS-web-player-sdk/plugin-usage/)
+        Please refer to the demo for more details: [https://straas.github.io/StraaS-web-player-sdk/demo/plugin-usage/](https://straas.github.io/StraaS-web-player-sdk/demo/plugin-usage/)
 
 * **playerVars** (optional)：
   #### loopPlay
