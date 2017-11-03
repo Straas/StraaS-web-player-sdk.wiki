@@ -1,11 +1,12 @@
 <!-- TOC -->
 
-- [Getting Started](#getting-started)
+- [Overview](#overview)
+- [Breaking Change](#breaking-change)
 - [Demo](#demo)
 - [HTML Sample](#html-sample)
-  - [Import StraaS SDK](#import-straas-sdk)
-  - [How to use StraaS SDK](#how-to-use-straas-sdk)
-  - [Initialize player](#initialize-player)
+    - [Import StraaS Web Player SDK](#import-straas-web-player-sdk)
+    - [How to use StraaS Web Player SDK](#how-to-use-straas-web-player-sdk)
+    - [Initialize player](#initialize-player)
 - [Player Properties](#player-properties)
 - [Player Events](#player-events)
     - [**onVideoChange**](#onvideochange)
@@ -40,17 +41,16 @@
     - [**levelchange**](#levelchange-supported-since-v150)
 - [Player Functions](#player-functions)
 - [Get iframe from player](#get-iframe-from-player)
-- [Sample Code (index.js)](#sample-code-indexjs)
 
 <!-- /TOC -->
 
+# Overview
+
+Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player properties, player events, and player function are also provided in detail.
+
 # Breaking Change
 
-#### Consider stability and compatibility, The lastest link ( https://app.straas.net/straas_sdk ) ALWAYS redirects to version 1.2.3, and is deprecated. We encourage our users to migrate to fixed URL instead of straas_sdk, and fully test in development or staging environment for new release.
-
-# Getting Started
-
-This section introduces how to initialize a StraaS player by iframe SDK. StraaS SDK provides more advanced setting, such as video type, loop, autoPlay and event to listen.
+**Consider stability and compatibility, The lastest link ( https://app.straas.net/straas_sdk ) ALWAYS redirects to version 1.2.3, and is deprecated. We encourage our users to migrate to fixed URL instead of straas_sdk, and fully test in development or staging environment for new release.**
 
 # Demo
 
@@ -75,14 +75,14 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 </html>
 ```
 
-## Import StraaS SDK
+## Import StraaS Web Player SDK
 
 ```js
 <!-- https://github.com/StraaS/StraaS-web-player-sdk/releases //-->
 <script src="https://app.straas.net/sdk/1.3.0/player-sdk.js"></script>
 ```
 
-## How to use StraaS SDK
+## How to use StraaS Web Player SDK
 
 In [index.js](https://straas.github.io/StraaS-web-player-sdk/basic/index.js), it writes code as
 below to get player instance. Notice that: StraaS SDK is loads asynchronously, so you will need to
