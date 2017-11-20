@@ -227,9 +227,9 @@ player = new Player('#player', {
   for more videojs options, see [videojs docs](http://docs.videojs.com/index.html)
 
 * **deps** (optional):
-	The `deps` takes your urls (`*.js` and `*.css`) and SDK will import they internally, which means you can either import videojs plugins or import libraries such as `lodash` and `jQuery` on this argument.
+	SDK takes urls of your custom dependencies (`*.js` and `*.css`), and import them internally. You can either import videojs plugins or libraries such as `lodash` and `jQuery` via this argument.
 
-  If You importted libraries, you can use the functionality that provided by libraries on your plugins.
+  If you imports libraries, you can use the functionalities provided by libraries on your plugins.
 
 	for instance:
 
