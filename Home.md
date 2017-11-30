@@ -198,6 +198,9 @@ player = new Player('#player', {
 * **accountId** (required)：
     - Put your StraaS account id at this column.
 
+* **cacheJsDeps** (optional):
+    - If this option is supplied with true value, all the javascript URL defined in "deps" option will be requested without timestamp key, allowing cached by browsers. 
+
 * **token** (optional)：
 
     This token means jwt token, you get this token from [StraaS API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
