@@ -198,7 +198,7 @@ player = new Player('#player', {
 * **accountId** (required)：
     - Put your StraaS account id at this column.
 
-* **cacheJsDeps** (optional):
+* **cacheJsDeps** (optional, >= 1.9.0):
     - If this option is supplied with true value, all the javascript URL defined in "deps" option will be requested without timestamp key, allowing cached by browsers. 
 
 * **token** (optional)：
