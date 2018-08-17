@@ -342,11 +342,11 @@ player = new Player('#player', {
 
     - `false` (default) - Show built-in payment UI if payment rules exists
 
-  #### objectFit
-  > Set object fit mode of player's video and poster.
-
   #### playlistVideoId
   > Specify the initial video to play when loading the playlist.
+
+  #### objectFit
+  > Set object fit mode of player's video and poster.
 
     - `Player.ObjectFit.CONTAIN` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
     - `Player.ObjectFit.COVER` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
