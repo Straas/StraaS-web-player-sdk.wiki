@@ -156,7 +156,7 @@ player = new Player('#player', {
   type: Player.Type.VIDEO,
   id: '84HhWLCK',                        // requirement, replace by yours
   accountId: 'straas.io',                // requirement, replace by yours
-  appToken: 'xxxxx',                     // requirement, should retrieve "appToken" from server side
+  appToken: 'xxxxx',                     // requirement, should retrieve "appToken" from the server side
   playerVars: {
     loop: Player.Loop.YES,
     autoplay: Player.Autoplay.YES,
