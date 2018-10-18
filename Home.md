@@ -69,7 +69,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
   <body>
     <div id="player"></div>
     <!-- https://github.com/StraaS/StraaS-web-player-sdk/releases //-->
-    <script src="https://app.straas.net/sdk/1.3.0/player-sdk.js"></script>
+    <script src="https://app.straas.net/sdk/2.1.0/player-sdk.js"></script>
     <script src="./index.js"></script>
   </body>
 </html>
@@ -79,7 +79,7 @@ Below is a html sample which import StraaS SDK and `index.js`, `index.js` is the
 
 ```js
 <!-- https://github.com/StraaS/StraaS-web-player-sdk/releases //-->
-<script src="https://app.straas.net/sdk/1.3.0/player-sdk.js"></script>
+<script src="https://app.straas.net/sdk/2.1.0/player-sdk.js"></script>
 ```
 
 ## Use StraaS Web Player SDK
@@ -156,7 +156,7 @@ player = new Player('#player', {
   type: Player.Type.VIDEO,
   id: '84HhWLCK',                        // requirement, replace by yours
   accountId: 'straas.io',                // requirement, replace by yours
-  token: '',
+  appToken: 'xxxxx',                     // requirement, should retrieve "appToken" from server side
   playerVars: {
     loop: Player.Loop.YES,
     autoplay: Player.Autoplay.YES,
