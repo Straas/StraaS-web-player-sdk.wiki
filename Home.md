@@ -48,7 +48,7 @@
 
 Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player config, properties, events, and functions are also provided in detail.
 
-# Breaking Change
+# Breaking Changes
 
 **The lastest link ( https://app.straas.net/straas_sdk ) will ALWAYS redirect to version 1.2.3, and its usage is deprecated. It's encouraged to use fixed URL instead of straas_sdk.**
 
