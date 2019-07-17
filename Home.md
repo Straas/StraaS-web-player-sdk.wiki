@@ -46,11 +46,7 @@
 
 # Overview
 
-Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player config, properties, events, and functions are also provided in detail.
-
-# Breaking Changes
-
-**The lastest link ( https://app.straas.net/straas_sdk ) will ALWAYS redirect to version 1.2.3, and its usage is deprecated. It's encouraged to use fixed URL instead of straas_sdk.**
+Here are samples to demonstrate how to initialize and utilize a StraaS web player with StraaS Web Player SDK. References of player config, properties, events, and functions are also provided in detail. The content of wiki is based on last version SDK. You can check [Changelog](https://github.com/StraaS/StraaS-web-player-sdk/releases) to know the differences between versions.
 
 # Demo
 
@@ -154,9 +150,10 @@ https://github.com/StraaS/StraaS-web-player-sdk/releases
 ```js
 player = new Player('#player', {
   type: Player.Type.VIDEO,
-  id: '84HhWLCK',                        // requirement, replace by yours
-  accountId: 'straas.io',                // requirement, replace by yours
-  appToken: 'xxxxx',                     // requirement, should retrieve "appToken" from the server side
+  id: '84HhWLCK',                 // requirement, replace by yours
+  accountId: 'straas.io',         // requirement, replace by yours
+  appToken: 'xxxxx',              // requirement, should retrieve "appToken" from the server side
+  memberToken: '[YOUR MEMBER TOKEN]',           // optional
   playerVars: {
     loop: Player.Loop.YES,
     autoplay: Player.Autoplay.YES,
@@ -198,7 +195,7 @@ player = new Player('#player', {
 * **accountId** (required)：
     - Put your StraaS account id at this column.
 
-* **token** (optional)：
+* **memberToken** (optional)：
 
     This token means jwt token, you get this token from [StraaS API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
 
