@@ -40,6 +40,7 @@
     - [**livestreaming**](#livestreaming)
     - [**levelchange**](#levelchange-supported-since-v150)
 - [Player Functions](#player-functions)
+    - [**updateConfigurations**](#updateConfigurations)
     - [Get iframe from player](#get-iframe-from-player)
 
 <!-- /TOC -->
@@ -665,6 +666,15 @@ player.unMute(): void
 player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
 ```
 
+### updateConfigurations
+
+Require player SDK version >= 3.3.2
+
+Call this method to inform the player to load the video with specific video id
+
+Usage: player.updateConfigurations({ id: "new video id"})
+
+[Version 3.3.2] Only id property is permitted, other properties will be ignored.
 ### Get iframe from player
 
 You can get iframe object from player function getIframe().
