@@ -224,6 +224,9 @@ player = new Player('#player', {
 
   for more videojs options, see [videojs docs](http://docs.videojs.com/index.html)
 
+* **enableJsDeps** (optional):
+	This attribute must be `true` when third-party plugins is used.
+
 * **deps** (optional):
 	SDK takes urls of your custom dependencies (`*.js` and `*.css`), and import them internally. You can either import videojs plugins or libraries such as `lodash` and `jQuery` via this argument.
 
@@ -252,7 +255,7 @@ player = new Player('#player', {
 * **plugins** (optional):
 
 	The `plugins` takes your argument for your videojs plugins, SDK will register and initialize the plugins internally. Before you use this, make sure you are specified urls as dependencies on the argument2.`deps`.
-
+	There are many [video.js extensions](https://videojs.com/plugins/) can be used.
 	for instance:
 
 	```
