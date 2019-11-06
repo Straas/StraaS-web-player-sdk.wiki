@@ -154,7 +154,7 @@ player = new Player('#player', {
   id: '84HhWLCK',                 // requirement, replace by yours
   accountId: 'straas.io',         // requirement, replace by yours
   appToken: 'xxxxx',              // requirement, should retrieve "appToken" from the server side
-  memberToken: '[YOUR MEMBER TOKEN]',           // optional
+  memberToken: '[YOUR MEMBER TOKEN]', // optional. If user is Guest, then this column is unnecessary
   playerVars: {
     loop: Player.Loop.YES,
     autoplay: Player.Autoplay.YES,
@@ -200,7 +200,7 @@ player = new Player('#player', {
 
     This token means jwt token, you get this token from [StraaS API](https://github.com/StraaS/web-document/wiki/Authentication#access-tokens). And your end-user should keep this token in their device.
 
-    - Guest does not have token (Null), if this column is Null, SDK assumes this user is a guest.
+    - Guest does not have token (Null), if this column value is `null`, `undefined` or empty string, SDK assumes this user is a guest.
     - This token is for verifying whether this user has permission to access this video or not.
     - If VOD is free to access, you can assign arbitrary value even Null to this column.
 
