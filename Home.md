@@ -352,11 +352,11 @@ player = new Player('#player', {
     - `Player.ObjectFit.CONTAIN` (default) - Player's video and poster are sized to maintain its aspect ratio while fitting within the element’s content box.
     - `Player.ObjectFit.COVER` - Player's video and poster are sized to maintain its aspect ratio while filling the element’s entire content box.
 
- #### videoTitle ( >= 3.4.0 )
-> Set the video's title attribute
+  #### videoTitle ( >= 3.4.0 )
+  > Set the video's title attribute
 
-    -  The video control panel with the title will show on the lock screen of iOS Platform.
-    -  Android platforms use the top domain's title ( title tag in the HTML head section ) instead to show on the lock screen.
+  -  The video control panel with the title will show on the lock screen of iOS Platform.
+  -  Android platforms use the top domain's title ( title tag in the HTML head section ) instead to show on the lock screen.
 
 ## Player Properties
 > Getters and setters of SDK Web Player instances.
