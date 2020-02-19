@@ -531,14 +531,12 @@ player = new Player(..., {
         */
       },
       onError: function onError(event) {
-        console.log(event)
+        console.log(event.data)
         /*
           {
-            target: player
-            data: {
-              code: Player.ErrorReason.NOT_FOUND
-              reason: 'Video 84HhWLCK not found'
-            }
+              code: 2
+              straasErrorCode: "CMS_API_REQUEST_TOO_MANY_REQUESTS"
+              message: "The server is busy. Please try again later."
           }
         */
 
@@ -564,17 +562,13 @@ player = new Player(..., {
         - id: id of this video
 
 #### **onError**
-- Sent when an error occurred.
+- Sent when an error occurred. ( >= 3.4.1 )
 - target: player
-    - The player object
+    - The player object triggering the "onError" event
 - data:
-    - code
-        - (1001) Player.ErrorReason.UNAUTHORIZED: You haven't logged in
-        - (1003) Player.ErrorReason.FORBIDDEN: You have logged in, but you don't have permission
-        - (1004) Player.ErrorReason.NOT_FOUND: The resource is not found
-        - (1012) Player.ErrorReason.NOT_ALLOW_DOMAIN: The content provider does not allow viewers which are from other domain (website)
-        - (1023) Player.ErrorReason.UNAVAILABLE: The video is unavailable
-    - reason: error message
+    - code:  <number> Reference: https://developer.mozilla.org/en-US/docs/Web/API/MediaError
+    - straasErrorCode:  <string> "The constant string code represents the error state"
+    - message: <string> "The default user-friendly error message"
 
 #### **abort**
 * Sent when playback is aborted; for example, if the media is playing and is restarted from the beginning, this event is sent.
