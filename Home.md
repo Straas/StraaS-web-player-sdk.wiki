@@ -288,6 +288,10 @@ player = new Player('#player', {
 
         Please refer to the demo for more details: [https://straas.github.io/StraaS-web-player-sdk/demo/plugin-usage/](https://straas.github.io/StraaS-web-player-sdk/demo/plugin-usage/)
 
+* **controls** (optional):
+
+       Get or set whether or not the controls are showing.
+
 * **playerVars** (optional)：
   #### loopPlay
 
