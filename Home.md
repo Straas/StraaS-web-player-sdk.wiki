@@ -304,6 +304,8 @@ player = new Player('#player', {
     - `Player.AutoPlay.YES` - **Supported on iOS 10 or above with new release 1.1.0**
 
     - `Player.AutoPlay.NO` (default)
+    
+    - `Player.AutoPlay.ANY` - **Autoplay video normally if browser allow. If not, Mute and play video. It works on most browsers.**
 
     note:
 
