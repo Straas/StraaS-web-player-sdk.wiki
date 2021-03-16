@@ -676,7 +676,7 @@ player.unMute(): void
 player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
 ```
 
-```playVideoAnyway``` function will play video if browser allows. If not, mute and then play video. It works on most browsers. We suggest you to use it by option way(please see Player.AutoPlay.ANY above) or call it at ```canplay``` event once like example below.
+```playVideoAnyway``` function will play video if browser allows. If not, mute and then play video. It works on most browsers. We suggest you to use it in option way(please see ```Player.AutoPlay.ANY``` above) or call it at ```canplay``` event once like example below.
 
 ```
 player.one('canplay', () => {
