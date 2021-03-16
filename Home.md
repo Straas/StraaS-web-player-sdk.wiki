@@ -305,7 +305,7 @@ player = new Player('#player', {
 
     - `Player.AutoPlay.NO` (default)
     
-    - `Player.AutoPlay.ANY` - **Autoplay video normally if browser allow. If not, Mute and play video. It works on most browsers.**
+    - `Player.AutoPlay.ANY` - **Autoplay video normally if browser allows. If not, Mute and play video. It works on most browsers.**
 
     note:
 
@@ -669,10 +669,19 @@ Player functions enable developers to control the player instance in a synchrono
 
 ```js
 player.playVideo(): void
+player.playVideoAnyway() : void
 player.pauseVideo(): void
 player.mute(): void
 player.unMute(): void
 player.setVolume(percent: number): void  // ex: player.setVolume(0.3)
+```
+
+```playVideoAnyway``` function will play video if browser allows. If not, mute and then play video. It works on most browsers. We suggest you to use it by option way(please see Player.AutoPlay.ANY above) or call it at ```canplay``` event once like example below.
+
+```
+player.one('canplay' => {
+  player.playVideoAnyway()
+})
 ```
 
 ### updateConfigurations
