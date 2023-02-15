@@ -426,9 +426,9 @@ player.volume = 0.5 // set player volume to 0.5
 
   Get if the player is paused.
 
-* **playbackRate**
+* **playbackSpeed**
 
-  Get or set the current playback rate. A playback rate of 1.0 represents normal speed and 0.5 would indicate half-speed playback, for instance.
+  Get or set the current playbackSpeed. A playbackSpeed of 1.0 represents normal speed and 0.5 would indicate half-speed playback, for instance.
 
 * **readyState**
 
